@@ -4,6 +4,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 import torch
 import transformers.utils.import_utils
+from huggingface_hub import HfApi, login
 
 if not hasattr(torch, "float8_e8m0fnu"):
     setattr(torch, "float8_e8m0fnu", torch.float32)
@@ -83,3 +84,14 @@ def verify_system_health():
         "cuda_active": torch.cuda.is_available(),
         "python_runtime": sys.version.split()[0]
     }
+    
+login()
+
+api = HfApi()
+
+api.upload_folder(
+    folder_path="models/roberta_encoder",
+    repo_id="rinmdfa/anime-comments-sentiment-predictor",
+    repo_type="model"
+)
+print("Upload complete!")

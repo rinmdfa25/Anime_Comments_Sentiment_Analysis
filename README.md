@@ -114,7 +114,7 @@ git lfs pull
 
 - Run The Notebook using .venv kernels
 
-### Models
+## Models
 
 Because the size of the chosen model components exceeds GitHub's file limitations, the weights must be added manually to your local repository workspace:
 
@@ -134,7 +134,23 @@ nolimit-ds-test-Raihan-Muhammad-Daffa/
         └── model.safetensors
 ```
 
-### Pipelines
+## Pipelines
 
 Heres the pipeline of all phases
 ![pipeline](doc/AnimeCommentSentimentAnalysis-FlowChart.png) <br/>
+
+## Deployment
+
+The deployment for the models in Hugging face
+
+### HuggingFace Space
+
+```
+https://huggingface.co/spaces/rinmdfa/anime-comment-sentiment-api
+```
+
+### HuggingFace Model
+
+```
+https://huggingface.co/rinmdfa/anime-comments-sentiment-predictor
+```

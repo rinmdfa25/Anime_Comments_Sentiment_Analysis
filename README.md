@@ -118,12 +118,15 @@ git lfs pull
 
 Because the size of the chosen model components exceeds GitHub's file limitations, the weights must be added manually to your local repository workspace:
 
-1. Download the datasets of animeReviewsOrderByTime.csv and model.safetensors from the source link
+1. Download the datasets of animeReviewsOrderByTime.csv and model.safetensors from the drive (https://drive.google.com/drive/folders/1oEtlu3-AWPAZJk5nZ48mInctrJs8tbms?usp=drive_link) or use install it from git lfs
 2. Extract the archive directly into the root directory of this project.
 3. Ensure that the files are positioned exactly as shown below:
 
 ```text
 nolimit-ds-test-Raihan-Muhammad-Daffa/
+|
+├── data/
+|   └── animeReviewsOrderByTime.csv
 └── models/
     ├── best_model.joblib         # The chosen classification model head
     └── roberta_encoder/          # The chosen text embedding model directory

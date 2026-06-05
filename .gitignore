@@ -1,8 +1,8 @@
-# # Ignore the data files
+# Ignore the data files
 
-# data/animeReviewsOrderByTime.csv
+data/animeReviewsOrderByTime.csv
 
-# # Ignore local model checkpoints
+# Ignore local model checkpoints
 
-# models/roberta_encoder/
-# \*.safetensors
+models/roberta_encoder/
+\*.safetensors
